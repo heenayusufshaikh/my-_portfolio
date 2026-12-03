@@ -1,0 +1,18 @@
+name: My Portfolio Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  check-website:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code lena
+        uses: actions/checkout@v4
+
+      - name: Check karo index.html hai
+        run: ls -l index.html
+
+      - name: Ho gaya
+        run: echo "Heena ki website ready hai!"
